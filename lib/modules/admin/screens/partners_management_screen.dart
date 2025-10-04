@@ -1,0 +1,1 @@
+// TODO: implement partners management screen
